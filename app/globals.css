@@ -12,7 +12,9 @@
     --background-end-rgb: 0, 0, 0;
   }
 }
-
+html {
+  scroll-behavior: smooth;
+}
 body {
   /* experimental */
   @apply transition-all ease-linear duration-1000 w-full  text-gray-900 dark:text-yellow-400 mx-auto z-0;
