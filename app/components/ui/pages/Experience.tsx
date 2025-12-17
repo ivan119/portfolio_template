@@ -1,6 +1,6 @@
 import { ComponentProps } from 'react';
 
-type Props = ComponentProps<never>;
+type Props = Record<string, unknown>;
 
 export default function Experience({}: Props) {
   return (
