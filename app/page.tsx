@@ -1,6 +1,6 @@
 import Hero from '@/app/components/ui/Hero';
 import About from '@/app/components/ui/pages/About';
-import Experience from '@/app/components/ui/pages/Experience';
+import Experience from '@/app/components/ui/pages/Experience/Experience';
 
 export default function Home() {
   return (
