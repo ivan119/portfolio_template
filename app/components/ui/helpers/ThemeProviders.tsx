@@ -1,17 +1,16 @@
-"use client";
+'use client';
 
-import dynamic from "next/dynamic";
-import * as React from "react";
+import dynamic from 'next/dynamic';
+import * as React from 'react';
 
 // Dynamically import ThemeProvider with no SSR
-const NextThemesProvider = dynamic(
-    () => import("next-themes").then((mod) => mod.ThemeProvider),
-    { ssr: false }
-);
+const NextThemesProvider = dynamic(() => import('next-themes').then((mod) => mod.ThemeProvider), {
+  ssr: false,
+});
 
 export function ThemeProvider({
-                                  children,
-                                  ...props
-                              }: React.ComponentProps<typeof NextThemesProvider>) {
-    return <NextThemesProvider {...props}>{children}</NextThemesProvider>;
+  children,
+  ...props
+}: React.ComponentProps<typeof NextThemesProvider>) {
+  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;
 }
